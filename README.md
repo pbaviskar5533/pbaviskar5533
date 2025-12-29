@@ -1,21 +1,33 @@
-# 💫 About Me:
-👨‍💻 About Me<br><br>Linux & DevOps enthusiast with a strong hands-on focus on Linux system administration, containers, and infrastructure automation.<br>I enjoy building real-world projects that simulate production environments and continuously improving my skills through practical implementation.<br><br>🔭 I’m currently working on<br><br>Linux Administration labs (users, permissions, systemd, storage, NFS, SELinux)<br><br>Containerized applications using Podman & Docker<br><br>Multi-VM architectures (DB, App, NFS)<br><br>Infrastructure provisioning using Terraform (AWS basics)<br><br>👯 I’m looking to collaborate on<br><br>Linux administration projects<br><br>DevOps beginner-friendly or open-source projects<br><br>Container, Kubernetes, or automation-based repositories<br><br>🤝 I’m looking for help with<br><br>Production-level DevOps best practices<br><br>Kubernetes & OpenShift real-world use cases<br><br>CI/CD pipeline design and industry workflows<br><br>🌱 I’m currently learning<br><br>Advanced Linux Administration<br><br>Kubernetes & OpenShift fundamentals<br><br>Terraform for cloud automation<br><br>Bash scripting & Ansible basics<br><br>💬 Ask me about<br><br>Linux (RHEL, openSUSE, Ubuntu)<br><br>Podman vs Docker<br><br>NFS & multi-VM setups<br><br>Git & GitHub CLI workflow<br><br>DevOps fundamentals<br><br>⚡ Fun fact<br><br>I transitioned into DevOps from a non-IT academic background, and I strongly believe hands-on practice matters more than theory.
+## 💫 About Me
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/piyush-baviskar-228177211) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:baviskarpiyush389@gmail.com) 
-
-# 💻 Tech Stack:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=pbaviskar5533&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=pbaviskar5533&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pbaviskar5533&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
+Linux & DevOps enthusiast with a strong hands-on focus on **Linux system administration, containers, and infrastructure automation**. I enjoy building **real-world, production-like projects** and continuously improving my skills through practical implementation. I transitioned into DevOps from a non-IT academic background and strongly believe that **hands-on practice matters more than theory**.
 ---
-[![](https://visitcount.itsvg.in/api?id=pbaviskar5533&icon=10&color=7)](https://visitcount.itsvg.in)
+### 🔭 Currently Working On
+- Linux administration labs (users, permissions, systemd, storage, NFS, SELinux)
+- Containerized applications using **Podman & Docker**
+- **Multi-VM architectures** (DB, App, NFS)
+- Infrastructure provisioning using **Terraform (AWS basics)**
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👯 Open to Collaborate On
+- Linux administration projects
+- DevOps beginner-friendly or open-source repositories
+- Container, Kubernetes, or automation-based projects
+
+### 🌱 Currently Learning
+- Advanced Linux administration
+- Kubernetes & OpenShift fundamentals
+- Terraform for cloud automation
+- Bash scripting & Ansible basics
+
+### 💬 Ask Me About
+Linux (RHEL, openSUSE, Ubuntu), Podman vs Docker, NFS & multi-VM setups, Git & GitHub CLI workflows, DevOps fundamentals.
+---
+## 🌐 Socials
+- LinkedIn: <add-link-here>
+- Email: <add-email-here>
+---
+## 💻 Tech Stack
+**Cloud:** AWS, Azure, Google Cloud  
+**Containers & DevOps:** Docker, Podman, Git, GitHub, GitHub Actions, GitLab  
+**Web & Databases:** Apache, MySQL, MariaDB, PostgreSQL, MongoDB, Redis  
+**CI/CD & Tools:** Jenkins
