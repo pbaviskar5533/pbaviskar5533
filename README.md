@@ -23,8 +23,8 @@ Linux & DevOps enthusiast with a strong hands-on focus on **Linux system adminis
 Linux (RHEL, openSUSE, Ubuntu), Podman vs Docker, NFS & multi-VM setups, Git & GitHub CLI workflows, DevOps fundamentals.
 ---
 ## 🌐 Socials
-- LinkedIn: <add-link-here>
-- Email: <add-email-here>
+- LinkedIn: www.linkedin.com/in/piyush-baviskar-228177211
+- Email: baviskarpiyush389@gmail.com
 ---
 ## 💻 Tech Stack
 **Cloud:** AWS, Azure, Google Cloud  
